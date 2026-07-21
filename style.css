@@ -1,0 +1,581 @@
+/* RESET PADRÃO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eef1f2; /* Um cinza-gelo muito claro e moderno */
+    font-family: 'Arial Black', Gadget, sans-serif; /* Fonte pesada para títulos urbanos */
+    color: #111111;
+    overflow-x: hidden;
+}
+
+/* BARRA DO TOPO INDUSTRIAL */
+.topo-grife {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: rgba(238, 241, 242, 0.95);
+    border-bottom: 2px solid #111111; /* Linha preta grossa marcante */
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-grife {
+    font-size: 1.4rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #111111;
+}
+
+.logo-grife span {
+    font-weight: 300;
+    color: #666666;
+}
+
+.links-grife {
+    font-family: Arial, sans-serif;
+}
+
+.links-grife a {
+    text-decoration: none;
+    color: #111111;
+    margin: 0 15px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: opacity 0.3s ease;
+}
+
+.links-grife a:hover {
+    opacity: 0.6;
+}
+
+/* ÁREA DE ABERTURA (HERO) */
+.banner-grife {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 140px 8% 60px 8%;
+    gap: 50px;
+}
+
+.banner-grife-texto {
+    max-width: 600px;
+    font-family: Arial, sans-serif; /* Parágrafos limpos */
+}
+
+.banner-grife-texto .tag-grife {
+    color: #111111;
+    background-color: #ffffff;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    display: inline-block;
+    padding: 6px 12px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    border: 1px solid #111111;
+}
+
+.banner-grife-texto h1 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 3.5rem;
+    line-height: 1.05;
+    color: #111111;
+    margin-bottom: 25px;
+    letter-spacing: -2px; /* Letras coladinhas igual revista de moda */
+}
+
+.banner-grife-texto p {
+    color: #444444;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    max-width: 500px;
+}
+
+/* Botão retangular bruto de alta costura */
+.btn-grife {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #111111; /* Preto puro */
+    padding: 18px 40px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    transition: all 0.3s ease;
+}
+
+.btn-grife:hover {
+    background-color: transparent;
+    color: #111111;
+    border: 2px solid #111111;
+    transform: translateY(-2px);
+}
+
+/* Imagem do modelo */
+.banner-grife-imagem {
+    flex: 1;
+    max-width: 450px;
+    display: flex;
+    justify-content: center;
+}
+
+.banner-grife-imagem img {
+    width: 100%;
+    height: auto;
+    border: 2px solid #111111; /* Moldura preta marcante */
+    box-shadow: 15px 15px 0px #111111; /* Sombra sólida industrial duríssima! */
+}
+
+/* Celular */
+@media (max-width: 850px) {
+    .banner-grife {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 160px;
+    }
+    .links-grife { display: none; }
+    .banner-grife-texto h1 { font-size: 2.2rem; letter-spacing: -1px; }
+    .banner-grife-imagem { max-width: 280px; }
+}
+
+/* 5. SEÇÃO VITRINE DO DROP (STREETWEAR) */
+.secao-drop {
+    width: 100%;
+    padding: 100px 8%;
+    background-color: #ffffff; /* Fundo branco puro para destacar do cinza gelo */
+}
+
+.titulo-drop {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.sub-drop {
+    font-family: Arial, sans-serif;
+    color: #666666;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.titulo-drop h2 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 2.2rem;
+    letter-spacing: -1px;
+    color: #111111;
+}
+
+/* Grade de produtos */
+.grade-drop {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* O cartão da roupa limpo e simétrico */
+.card-roupa {
+    background-color: #ffffff;
+    border: 2px solid #111111; /* Borda grossa marcante */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Moldura que segura a foto e esconde o zoom */
+.moldura-foto {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    background-color: #eef1f2;
+    border-bottom: 2px solid #111111;
+}
+
+.moldura-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Efeito zoom na roupa ao passar o mouse */
+.card-roupa:hover .moldura-foto img {
+    transform: scale(1.06);
+}
+
+/* Informações do item */
+.info-roupa {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+}
+
+.info-roupa h3 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 1rem;
+    color: #111111;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+.preco-grife {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+/* Botão retangular preto chapado */
+.btn-sacola {
+    width: 100%;
+    background-color: #111111;
+    color: #ffffff;
+    border: none;
+    padding: 14px 0;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-sacola:hover {
+    background-color: transparent;
+    color: #111111;
+    outline: 2px solid #111111; /* Vira borda preta ao passar o mouse */
+}
+
+/* 6. MANIFESTO DA GRIFE */
+.secao-manifesto-grife {
+    width: 100%;
+    padding: 120px 8%;
+    background-color: #eef1f2; /* Volta para o cinza gelo */
+    text-align: center;
+    border-top: 2px solid #111111;
+}
+
+.manifesto-grife-conteudo {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.manifesto-grife-conteudo h2 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 2rem;
+    letter-spacing: -1px;
+    color: #111111;
+    margin-bottom: 25px;
+}
+
+.manifesto-grife-conteudo p {
+    font-family: Arial, sans-serif;
+    color: #444444;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+/* 7. RODAPÉ INDUSTRIAL */
+.rodape-grife {
+    width: 100%;
+    background-color: #111111; /* Fundo preto puro */
+    color: #ffffff;
+    padding: 80px 8% 30px 8%;
+}
+
+.conteudo-rodape-grife {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #333333;
+}
+
+.coluna-grife {
+    flex: 1;
+    min-width: 220px;
+}
+
+.coluna-grife h3 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.coluna-grife h3 span {
+    font-weight: 300;
+    color: #888888;
+}
+
+.coluna-grife h4 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.coluna-grife p {
+    font-family: Arial, sans-serif;
+    color: #888888;
+    font-size: 0.85rem;
+    line-height: 1.8;
+}
+
+/* COPYRIGHT FINAL */
+.copyright-grife {
+    text-align: center;
+    padding-top: 30px;
+}
+
+.copyright-grife p {
+    font-family: Arial, sans-serif;
+    color: #444444;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
+
+/* ROLAGEM SUAVE */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 8. TELA DO CARRINHO (CART INDUSTRIAL) */
+.container-sacola {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 140px 5% 60px 5%;
+    background-color: #eef1f2; /* Fundo cinza gelo */
+}
+
+.titulo-sacola {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 2rem;
+    letter-spacing: -1px;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #111111;
+    padding-bottom: 20px;
+}
+
+.layout-sacola {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.itens-sacola {
+    flex: 2;
+    min-width: 320px;
+}
+
+.cabecalho-sacola {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 2px solid #111111;
+    color: #666666;
+    font-family: Arial, sans-serif;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.cabecalho-sacola span:first-child { flex: 2; }
+.cabecalho-sacola span:not(:first-child) { flex: 1; text-align: center; }
+
+.linha-sacola-produto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+    border-bottom: 1px solid #111111;
+    font-family: Arial, sans-serif;
+}
+
+.sacola-detalhe {
+    flex: 2;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.sacola-detalhe img {
+    max-width: 70px;
+    height: auto;
+    border: 1px solid #111111;
+}
+
+.sacola-detalhe h3 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 0.95rem;
+}
+
+.sacola-detalhe p {
+    font-size: 0.75rem;
+    color: #666666;
+    margin-top: 5px;
+}
+
+.preco-sacola, .total-sacola {
+    flex: 1;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.total-sacola {
+    font-weight: bold;
+}
+
+/* Seletor de quantidade quadrado industrial */
+.qtd-sacola {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.qtd-sacola button {
+    background: #ffffff;
+    border: 1px solid #111111;
+    color: #111111;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* LATERAL RESUMO DA COMPRA */
+.resumo-sacola {
+    flex: 1;
+    min-width: 300px;
+    background-color: #ffffff;
+    padding: 30px;
+    border: 2px solid #111111; /* Caixa com borda preta grossa */
+    height: fit-content;
+}
+
+.resumo-sacola h2 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.linha-resumo-sacola {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+    font-family: Arial, sans-serif;
+}
+
+.frete-gratis-grife {
+    font-weight: bold;
+    color: #111111;
+}
+
+.cupom-grife {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.cupom-grife input {
+    flex: 2;
+    background-color: #ffffff;
+    border: 1px solid #111111;
+    padding: 10px;
+    color: #111111;
+    font-size: 0.8rem;
+}
+
+.cupom-grife button {
+    flex: 1;
+    background-color: #ffffff;
+    border: 1px solid #111111;
+    color: #111111;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
+
+.cupom-grife button:hover {
+    background-color: #111111;
+    color: #ffffff;
+}
+
+.total-grife-geral {
+    border-top: 2px solid #111111;
+    padding-top: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.btn-checkout {
+    width: 100%;
+    background-color: #111111;
+    color: #ffffff;
+    border: none;
+    padding: 16px 0;
+    font-weight: bold;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: opacity 0.3s ease;
+}
+
+.btn-checkout:hover {
+    opacity: 0.8;
+}
+
+.btn-back-shop {
+    display: block;
+    text-align: center;
+    color: #666666;
+    text-decoration: none;
+    font-size: 0.8rem;
+    margin-top: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.btn-back-shop:hover {
+    color: #111111;
+}
+
+/* Responsividade do Carrinho no Celular */
+@media (max-width: 600px) {
+    .linha-sacola-produto {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    .sacola-detalhe { flex-direction: column; }
+}

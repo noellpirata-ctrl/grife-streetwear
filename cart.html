@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart — KØDE Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER (Igual ao da Home com o link funcionando) -->
+    <header class="topo-grife">
+        <div class="logo-grife"><a href="index.html" style="text-decoration: none; color: #111111;">KØDE <span>STUDIO</span></a></div>
+        <nav class="links-grife">
+            <a href="index.html">Coleção</a>
+            <a href="index.html#manifesto">Manifesto</a>
+        </nav>
+    </header>
+
+    <!-- 2. CONTEÚDO DA SACOLA DE COMPRAS -->
+    <main class="container-sacola">
+        <h1 class="titulo-sacola">YOUR SHOPPING BAG //</h1>
+
+        <div class="layout-sacola">
+            
+            <!-- Tabela de Itens (Esquerda) -->
+            <div class="itens-sacola">
+                <div class="cabecalho-sacola">
+                    <span>Item Description</span>
+                    <span>Price</span>
+                    <span>Qty</span>
+                    <span>Total</span>
+                </div>
+
+                <!-- Item 1 -->
+                <div class="linha-sacola-produto">
+                    <div class="sacola-detalhe">
+                        <img src="modelo.png" alt="Oversized Hoodie">
+                        <div>
+                            <h3>KØDE OVERSIZED HOODIE</h3>
+                            <p>Size: L // Color: Matte Black</p>
+                        </div>
+                    </div>
+                    <span class="preco-sacola">$ 89.00</span>
+                    <div class="qtd-sacola">
+                        <button>-</button>
+                        <span>1</span>
+                        <button>+</button>
+                    </div>
+                    <span class="total-sacola">$ 89.00</span>
+                </div>
+            </div>
+
+            <!-- Resumo da Compra (Direita) -->
+            <div class="resumo-sacola">
+                <h2>ORDER SUMMARY //</h2>
+                
+                <div class="linha-resumo-sacola">
+                    <span>Subtotal</span>
+                    <span>$ 89.00</span>
+                </div>
+                <div class="linha-resumo-sacola">
+                    <span>Standard Shipping</span>
+                    <span class="frete-gratis-grife">FREE</span>
+                </div>
+                
+                <!-- Caixa de Cupom Industrial -->
+                <div class="cupom-grife">
+                    <input type="text" placeholder="DISCOUNT CODE">
+                    <button>APPLY</button>
+                </div>
+
+                <div class="linha-resumo-sacola total-grife-geral">
+                    <span>TOTAL</span>
+                    <span>$ 89.00</span>
+                </div>
+
+                <button class="btn-checkout">PROCEED TO CHECKOUT</button>
+                <a href="index.html" class="btn-back-shop">← Back to Collection</a>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
